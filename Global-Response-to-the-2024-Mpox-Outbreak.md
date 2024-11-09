@@ -18,9 +18,7 @@ WHO’s strategic response has emphasized collaboration with regional and local 
 
 ## A Critical Factor in Outbreak Management
 
-One of the greatest challenges in controlling mpox lies in effective diagnostics. The virus’s clinical symptoms are similar to other Orthopoxviruses, and its evolving transmission patterns add complexity to case identification and testing protocols. Timely and accurate diagnostic methods are essential for tracking the virus’s spread and isolating infected individuals. In response, the Africa CDC Diagnostic Advisory Committee (DAC) has developed guidelines for selecting high-quality molecular tests to support African nations in their diagnostic efforts.
-
-Medical scientists proposed several strategies to improve diagnostic response, including:
+One of the greatest challenges in controlling mpox lies in effective diagnostics. The virus’s clinical symptoms are similar to other Orthopoxviruses, and its evolving transmission patterns add complexity to case identification and testing protocols. Timely and accurate diagnostic methods are essential for tracking the virus’s spread and isolating infected individuals. In response, the Africa CDC Diagnostic Advisory Committee (DAC) has developed guidelines for selecting high-quality molecular tests to support African nations in their diagnostic efforts. Medical scientists proposed several strategies to improve diagnostic response, including:
 
 1. **Increased Access to Multiplex PCR Assays:** WHO has recommended nucleic acid amplification testing (NAAT), particularly PCR, for diagnosing mpox from lesion samples.
 
@@ -30,7 +28,7 @@ Medical scientists proposed several strategies to improve diagnostic response, i
 
 Investment in accurate, affordable, and user-friendly diagnostics is critical to containing mpox. Enhanced diagnostics would not only improve case management but also deepen our understanding of the virus’s evolution and spread, allowing for more effective public health interventions.
 
-## Moving Forward: Building Resilient and Equitable Health Systems
+## Building Resilient and Equitable Health Systems
 
 The 2024 mpox outbreak underscores the importance of a globally coordinated approach to infectious diseases, with equitable distribution of diagnostics, vaccines, and other resources at the core of outbreak management strategies. WHO’s strategic response plan, developed with international, regional, and local stakeholders, aims to bridge the resource gap, particularly for LMICs.
 

@@ -1,5 +1,3 @@
-# Global Response to the 2024 Mpox Outbreak: Prioritizing Enhanced Diagnostics and Equitable Resource Distribution
-
 The swift identification of mpox (MPXV) cases is crucial in controlling the spread of this potentially fatal virus, previously known as monkeypox. In August 2024, the World Health Organization (WHO) declared the outbreak a public health emergency of international concern, signaling the urgent need for a coordinated, global response. The outbreak, occurring just two years after a similar event in 2022, has prompted experts worldwide to call for a more unified international strategy.
 
 Dr. David O. Freedman, a professor and epidemiologist at the University of Alabama at Birmingham, has offered valuable insights on managing infectious disease outbreaks in a post-COVID world.

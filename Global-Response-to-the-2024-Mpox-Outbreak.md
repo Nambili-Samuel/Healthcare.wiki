@@ -1,32 +1,26 @@
-The swift identification of mpox (MPXV) cases is crucial in controlling the spread of this potentially fatal virus, previously known as monkeypox. In August 2024, the World Health Organization (WHO) declared the outbreak a public health emergency of international concern, signaling the urgent need for a coordinated, global response. The outbreak, occurring just two years after a similar event in 2022, has prompted experts worldwide to call for a more unified international strategy.
+The swift identification of [Mpox (MPXV)](https://www.who.int/news-room/fact-sheets/detail/mpox) cases is crucial in controlling the spread of this potentially fatal virus, previously known as monkeypox. In August 2024, the **World Health Organization (WHO)** declared the outbreak a public health emergency of international concern, signaling the urgent need for a coordinated, global response. The outbreak, occurring just two years after a similar event in 2022, has prompted experts worldwide to call for a more unified international strategy. Dr. David O. Freedman, a professor and epidemiologist at the University of Alabama at Birmingham, has offered valuable insights on managing infectious disease outbreaks in a post-COVID world.
 
-Dr. David O. Freedman, a professor and epidemiologist at the University of Alabama at Birmingham, has offered valuable insights on managing infectious disease outbreaks in a post-COVID world.
+## Mpox Demands Global Action
 
-## A Renewed Threat: Mpox Demands Global Action
+Mpox, part of the Orthopoxvirus genus along with smallpox, has two major clades with distinct geographical and epidemiological features. The ongoing 2024 outbreak primarily involves [Clade I mpox](https://www.cdc.gov/mpox/outbreaks/2023/index.html), historically concentrated in central Africa, which is known for its increased virulence and transmission routes. Unlike the 2022 outbreak of Clade II mpox, which was primarily linked to sexual transmission networks, Clade I mpox can spread through direct skin contact and contaminated surfaces, necessitating an update in public health approaches to contain its spread.
 
-Mpox, part of the Orthopoxvirus genus along with smallpox, has two major clades with distinct geographical and epidemiological features. The ongoing 2024 outbreak primarily involves Clade I, historically concentrated in central Africa, which is known for its increased virulence and transmission routes. Unlike the 2022 outbreak of Clade II mpox, which was primarily linked to sexual transmission networks, Clade I mpox can spread through direct skin contact and contaminated surfaces, necessitating an update in public health approaches to contain its spread.
-
-Dr. Freedman highlights that the 2022 mpox outbreak predominantly impacted wealthier nations that were well-resourced with vaccines and public health initiatives. "During the last outbreak, global intervention was largely absent in the African nations where mpox had long been endemic. This neglect allowed the virus to evolve unchecked, setting the stage for another outbreak,” Freedman noted.
+Dr. Freedman highlights that the [2022–2023 mpox outbreak](https://www.who.int/emergencies/situations/mpox-outbreak) predominantly impacted wealthier nations that were well-resourced with vaccines and public health initiatives. "During the last outbreak, the global intervention was largely absent in the African nations where mpox had long been endemic. This neglect allowed the virus to evolve unchecked, setting the stage for another outbreak,” Freedman noted.
 
 The current outbreak centers in the Democratic Republic of the Congo (DRC), where more than 21,000 cases and 600 deaths have been reported, with cases detected as far as Sweden and Thailand. The global spread of mpox underscores the reality that infectious diseases cross borders, highlighting the need for a cohesive international response.
 
-## Persistent Challenges in Outbreak Response
+## Persistent Challenges
 
-The 2024 mpox outbreak has brought to light ongoing issues in global health equity, echoing the resource disparities observed during the COVID-19 pandemic.
+The 2024 mpox outbreak has brought to light ongoing issues in global health equity, echoing the resource disparities observed during the COVID-19 pandemic. Dr. Freedman emphasized that [resource distribution](https://www.biomerieux.com/corp/en/blog/infectious-diseases/Global-Response-2024-Mpox-Outbreak-Need-Enhanced-Diagnostics-Equitable-Resource-Distribution.html) must be equitable. “Vaccine coverage, diagnostics, and education should be available to all regions. Excessive travel and trade restrictions will not stop the virus. What is needed is a commitment from wealthier nations to support affected areas even in the absence of immediate risk to their own populations.”
 
-Dr. Freedman emphasized that resource distribution must be equitable. “Vaccine coverage, diagnostics, and education should be available to all regions. Excessive travel and trade restrictions will not stop the virus. What is needed is a commitment from wealthier nations to support affected areas even in the absence of immediate risk to their own populations.”
+Many low-middle-income countries (LMICs) especially in Africa struggle to secure adequate resources for disease surveillance, diagnostics, and contact tracing. This results in underreported case numbers and complicates efforts to implement targeted interventions. While the African Union’s African [Medicines Agency (AMA)](https://au.int/sites/default/files/treaties/36892-treaty-0069_-_ama_treaty_e.pdf) aims to address some of these gaps, the initiative has faced setbacks due to challenges in leadership and governance. 
 
-Many low-to-middle income countries (LMICs) struggle to secure adequate resources for disease surveillance, diagnostics, and contact tracing. This results in underreported case numbers and complicates efforts to implement targeted interventions. While the African Union’s African Medicines Agency (AMA) aims to address some of these gaps, the initiative has faced setbacks due to challenges in leadership and governance. WHO’s strategic response has emphasized collaboration with regional and local partners to strengthen coordination, enhance diagnostic capabilities, and ensure equitable access to medical resources in affected areas, particularly in the DRC and neighboring nations.
+WHO’s strategic response has emphasized collaboration with regional and local partners to strengthen coordination, enhance diagnostic capabilities, and ensure equitable access to medical resources in affected areas, particularly in the DRC and neighboring nations. Dr. Freedman warned that recurring epidemics across Africa signal a broader global issue. “No one is safe until we are all safe,” he reiterated, underscoring the interconnectedness of global public health.
 
-Dr. Freedman warned that recurring epidemics across Africa signal a broader global issue. “No one is safe until we are all safe,” he reiterated, underscoring the interconnectedness of global public health.
+## A Critical Factor in Outbreak Management
 
-## Diagnostics: A Critical Factor in Outbreak Management
+One of the greatest challenges in controlling mpox lies in effective diagnostics. The virus’s clinical symptoms are similar to other Orthopoxviruses, and its evolving transmission patterns add complexity to case identification and testing protocols. Timely and accurate diagnostic methods are essential for tracking the virus’s spread and isolating infected individuals. In response, the Africa CDC Diagnostic Advisory Committee (DAC) has developed guidelines for selecting high-quality molecular tests to support African nations in their diagnostic efforts.
 
-One of the greatest challenges in controlling mpox lies in effective diagnostics. The virus’s clinical symptoms are similar to other Orthopoxviruses, and its evolving transmission patterns add complexity to case identification and testing protocols. Timely and accurate diagnostic methods are essential for tracking the virus’s spread and isolating infected individuals.
-
-In response, the Africa CDC Diagnostic Advisory Committee (DAC) has developed guidelines for selecting high-quality molecular tests to support African nations in their diagnostic efforts.
-
-Dr. Freedman proposed several strategies to improve diagnostic response, including:
+Medical scientists proposed several strategies to improve diagnostic response, including:
 
 1. **Increased Access to Multiplex PCR Assays:** WHO has recommended nucleic acid amplification testing (NAAT), particularly PCR, for diagnosing mpox from lesion samples.
 

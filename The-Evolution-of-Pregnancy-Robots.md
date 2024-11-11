@@ -18,8 +18,6 @@ With IVF, a viable embryo could be created outside the body, which sparked discu
 
 The advent of IVF raised ethical questions, but it also set scientists on a quest to refine and expand on the potential of assisted reproductive technologies. In the years that followed, scientists began experimenting with artificial wombs—devices designed to support fetal development without a human carrier.
 
-![EctoLife: Couples will donate sperm and egg cells to the facility so that they can be grown into a baby.](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWbnD0xAFQtzdAQuJM4VQJq8VDSWxJT3zH0DU1t1954keP_Z5YTpdGedTwF5AMb3AEfeirTwkzrSFZLbprTFRAp-yiyFy5HQKxeOaqKOC_Ajow1jJqTgs6b65ovRMjBGGgnjtd0Fu1ZCrd7bzb_fhEiVsunqVUeKSfQtmw42V6Y5Zet0fgRbEwQSu82KTV/s16000/Articial%20wombs.gif)
-
 The artificial womb itself is not yet a reality for human gestation, but significant advancements have been made with animal fetuses. In 2017, researchers from the Children’s Hospital of Philadelphia successfully used an artificial womb, dubbed the “[Biobag](https://www.nature.com/articles/ncomms15112),” to grow lamb fetuses. These lambs survived and developed healthily, indicating that this technology could eventually extend to human pregnancies. Although there are still considerable hurdles, researchers are optimistic that an artificial womb could support human fetuses in the not-so-distant future.
 
 ## 3. Elon Musk's Concept
@@ -40,7 +38,5 @@ Moreover, artificial wombs challenge traditional views on parenthood and gender 
 
 While the idea of fully functional pregnancy robots remains futuristic, advancements in biotechnology suggest it’s not purely a sci-fi fantasy. Scientists predict that within the next few decades, we could see partial artificial gestation systems that support pregnancies during the riskiest periods, such as early development or premature births.
 
-Scientists foresee a future where artificial wombs could be used in fertility clinics or specialized pregnancy centers to support women in high-risk pregnancies. Whether artificial wombs become an everyday solution for the global population or a niche tool for specific medical conditions, one thing is certain: the future of reproduction is likely to be heavily influenced by technological advancements.
-
-At the very least, the world will soon have to confront the ethical dilemmas and the profound impact that artificial wombs could have on the future of parenthood, family structures, and society.
+Scientists foresee a future where artificial wombs could be used in fertility clinics or specialized pregnancy centers to support women in high-risk pregnancies. Whether artificial wombs become an everyday solution for the global population or a niche tool for specific medical conditions, one thing is certain: the future of reproduction is likely to be heavily influenced by technological advancements. At the very least, the world will soon have to confront the ethical dilemmas and the profound impact that artificial wombs could have on the future of parenthood, family structures, and society.
 

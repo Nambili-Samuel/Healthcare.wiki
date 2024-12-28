@@ -1,4 +1,7 @@
-# Electronic Early Warning, Alert, and Response System (EWARS)
+# EWARS)
+![EWARS Thumbnail](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxL2zE04CcoBPIyuuyahFQnsONREg5Hlgywg&s)
+
+The importance of timely and accurate responses to emergencies, especially in public health, has become increasingly evident. One innovative approach to improving response times and effectiveness is the [Electronic Early Warning, Alert, and Response System (EWARS)](https://iris.who.int/bitstream/handle/10665/372180/9789240066762-eng.pdf?sequence=1).
 
 The importance of timely and accurate responses to emergencies, especially in public health, has become increasingly evident. One innovative approach to improving response times and effectiveness is the [Electronic Early Warning, Alert, and Response System (EWARS)](https://iris.who.int/bitstream/handle/10665/372180/9789240066762-eng.pdf?sequence=1).
 

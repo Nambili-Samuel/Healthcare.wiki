@@ -1,5 +1,5 @@
 # EWARS)
-![EWARS Thumbnail](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxL2zE04CcoBPIyuuyahFQnsONREg5Hlgywg&s)
+![EWARS Thumbnail](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT_BX2GV4_Tvu8FrGhCxfulS9FEvXScfKsIZm0jv-komDpjPcYxUH5VE0Btg3AALDBnb2u5gRDYbTxliAwVM7DKh1t-JRmnQEMZ-Y-XSuHyiLPUz0Q9ZsvxvGfVa93lVXb5vorrkQ0cQjdTJnm8ad4DWvg-KNRapf69K2_dsI0bq2qV_E6vWLljAK0NFFt/s16000/EWARS.JPG)
 
 The importance of timely and accurate responses to emergencies, especially in public health, has become increasingly evident. One innovative approach to improving response times and effectiveness is the [Electronic Early Warning, Alert, and Response System (EWARS)](https://iris.who.int/bitstream/handle/10665/372180/9789240066762-eng.pdf?sequence=1).
 
